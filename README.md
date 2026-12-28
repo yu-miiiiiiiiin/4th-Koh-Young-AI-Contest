@@ -29,7 +29,7 @@ python 4_score.py greedy yumin_solver_5
 python 3_view.py --solver yumin_solver_5 --dataset S00_sparse_fast_001 --open
 ```
 
-로컬 벤치마크는 공개 생성기의 8개 시나리오에서 구성한 **96회로 세트 8개**, 총 **768회로**에서 Greedy와 Yumin 1~5번을 비교했습니다. `4_score.py`의 기본 총점은 **CT 합 + 솔버 실행 시간 합 + 10 × 최적 코어 수 합**이며, 낮을수록 좋습니다. 5번은 Greedy 대비 세트 총점을 **52.98~57.33%** 낮췄고 검증 세트에서 최저 **12,695.36점**을 기록했습니다. [세트별 강건성 평가](yumin_main/robustness_results/README.md) · [회로별 결과 CSV](yumin_main/robustness_results/board_comparison.csv) · [규칙 재검증 CSV](yumin_main/robustness_results/validity_audit.csv)
+로컬 벤치마크는 공개 생성기의 8개 시나리오에서 구성한 **96회로 세트 8개**, 총 **768회로**에서 Greedy와 Yumin 1\~5번을 비교했습니다. `4_score.py`의 기본 총점은 **CT 합 + 솔버 실행 시간 합 + 10 × 최적 코어 수 합**이며, 낮을수록 좋습니다. 5번은 Greedy 대비 세트 총점을 **52.98~57.33%** 낮췄고 검증 세트에서 최저 **12,695.36점**을 기록했습니다. [세트별 강건성 평가](yumin_main/robustness_results/README.md) · [회로별 결과 CSV](yumin_main/robustness_results/board_comparison.csv) · [규칙 재검증 CSV](yumin_main/robustness_results/validity_audit.csv)
 
 ## 4D-REPUBLIC 알고리즘
 
