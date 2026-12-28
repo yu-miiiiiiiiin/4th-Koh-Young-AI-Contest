@@ -1,5 +1,4 @@
-# 4th-Koh-Young-AI-Contest
-| PCB AOI 검사 최적화
+# 4th-Koh-Young-AI-Contest| PCB AOI 검사 최적화
 
 ICCAS 2026 KohYoung AI Contest의 **Resource-Aware AOI Computation Time Optimization** 과제를 푸는 두 구현을 담았습니다. PCB 위 부품을 검사할 촬영 시야(FOV)를 배치하고, 촬영 순서와 검사 코어 수를 고려해 전체 검사 시간을 줄이는 문제입니다. [대회 페이지](https://iccas2026-kohyoung.github.io/contest/) · [문제 규칙](yumin_main/ICCAS_2026_CONTEST_RULES.html) · [입력 데이터 형식](yumin_main/ICCAS_2026_CONTEST_DATA_DESCRIPTION.html)
 
