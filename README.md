@@ -10,13 +10,13 @@ ICCAS 2026 KohYoung AI Contest의 **Resource-Aware AOI Computation Time Optimiza
 
 | 버전 | 구현 내용 |
 | --- | --- |
-| [1 · yumin_solver](yumin_main/yumin_solver/README.md) | 격자 원점을 바꿔가며 FOV를 배치하고, Side·Barcode 촬영에 함께 들어오는 부품을 묶습니다. |
-| [2 · yumin_solver_2](yumin_main/yumin_solver_2/README.md) | 부품별로 가능한 FOV 중심 범위를 사각형으로 표현하고, 여러 사각형을 한 점으로 덮는 Minimum Piercing 방식으로 촬영 위치를 고릅니다. |
-| [3 · yumin_solver_3](yumin_main/yumin_solver_3/README.md) | POMO 방식의 다중 시작점 탐색과 회전·반전 후보를 사용해 촬영 순서를 개선합니다. FOV 안에서는 검사 시간이 긴 작업을 우선 배치합니다. |
-| [4 · yumin_solver_4](yumin_main/yumin_solver_4/README.md) | 부품을 더 일찍 방문하는 호환 FOV에 재배정하고, 빈 FOV 제거와 중심 좌표 조정 후 촬영 순서를 다시 탐색합니다. |
-| [5 · yumin_solver_5](yumin_main/yumin_solver_5/README.md) | PCB의 부품 수, 밀도, 검사 시간 등으로 탐색 예산을 선택합니다. 선택 기능으로 Exact Set Cover와 대규모 이웃 탐색(LNS)을 지원합니다. |
-| [6 · yumin_solver_6](yumin_main/yumin_solver_6/README.md) | 4번의 초기 계획에서 짧은 구간의 검사 순서를 개선하고 Laguerre 기저 이차계획법(QP)으로 FOV 좌표를 보정합니다. |
-| [7 · yumin_solver_7](yumin_main/yumin_solver_7/README.md) | 회귀 트리 모델로 부품 이동·교환·FOV 병합 후보의 우선순위를 매기고, 채점 시뮬레이터로 실제 개선 여부를 판단합니다. |
+| [yumin_solver_1](yumin_main/yumin_solver/README.md) | 격자 원점을 바꿔가며 FOV를 배치하고, Side·Barcode 촬영에 함께 들어오는 부품을 묶습니다. |
+| [yumin_solver_2](yumin_main/yumin_solver_2/README.md) | 부품별로 가능한 FOV 중심 범위를 사각형으로 표현하고, 여러 사각형을 한 점으로 덮는 Minimum Piercing 방식으로 촬영 위치를 고릅니다. |
+| [yumin_solver_3](yumin_main/yumin_solver_3/README.md) | POMO 방식의 다중 시작점 탐색과 회전·반전 후보를 사용해 촬영 순서를 개선합니다. FOV 안에서는 검사 시간이 긴 작업을 우선 배치합니다. |
+| [yumin_solver_4](yumin_main/yumin_solver_4/README.md) | 부품을 더 일찍 방문하는 호환 FOV에 재배정하고, 빈 FOV 제거와 중심 좌표 조정 후 촬영 순서를 다시 탐색합니다. |
+| [yumin_solver_5](yumin_main/yumin_solver_5/README.md) | PCB의 부품 수, 밀도, 검사 시간 등으로 탐색 예산을 선택합니다. 선택 기능으로 Exact Set Cover와 대규모 이웃 탐색(LNS)을 지원합니다. |
+| [yumin_solver_6](yumin_main/yumin_solver_6/README.md) | 4번의 초기 계획에서 짧은 구간의 검사 순서를 개선하고 Laguerre 기저 이차계획법(QP)으로 FOV 좌표를 보정합니다. |
+| [yumin_solver_7](yumin_main/yumin_solver_7/README.md) | 회귀 트리 모델로 부품 이동·교환·FOV 병합 후보의 우선순위를 매기고, 채점 시뮬레이터로 실제 개선 여부를 판단합니다. |
 
 ### 실행 및 점수 비교
 
